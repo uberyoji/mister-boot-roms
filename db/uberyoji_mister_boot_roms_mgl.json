@@ -1,13 +1,13 @@
 
     {    
         "db_id": "uberyoji_mister_boot_roms_mgl",
-        "timestamp": 1797988768,
+        "timestamp": 1797988897,
         "files": {
             
             "|games/GameBoy/mister-boot.gb": {
                 "hash": "4cdf301d898ba7e87e086879d46fa1f5",
                 "size": 32768,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/mister-boot.gb",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/mister-boot.gb",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -16,7 +16,7 @@
             "|games/MegaDrive/mister-boot.md": {
                 "hash": "db6cabad069010368214b032d714efe5",
                 "size": 131072,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/mister-boot.md",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/mister-boot.md",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -25,7 +25,7 @@
             "|games/NES/mister-boot.nes": {
                 "hash": "8cb4810f690b6fcecfe66e47253f177b",
                 "size": 262160,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/mister-boot.nes",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/mister-boot.nes",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -34,7 +34,7 @@
             "|games/SMS/mister-boot.sms": {
                 "hash": "f5535d9934332f52d5760a403547057d",
                 "size": 32768,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/mister-boot.sms",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/mister-boot.sms",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -43,7 +43,7 @@
             "|games/SNES/mister-boot.sfc": {
                 "hash": "8bbf9ff1db725b5d96ec8f001467494e",
                 "size": 262144,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/mister-boot.sfc",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/mister-boot.sfc",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -52,7 +52,7 @@
             "|games/TGFX16/mister-boot.pce": {
                 "hash": "8c66c17a94a8fffa95abd611092079ed",
                 "size": 131072,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/mister-boot.pce",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/mister-boot.pce",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -61,7 +61,7 @@
             "|games/S32X/mister-boot.32x": {
                 "hash": "ebd43a0ffc4c55612857493d6f9256dc",
                 "size": 262144,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/mister-boot.32x",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/mister-boot.32x",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -70,7 +70,7 @@
             "|games/GBA/mister-boot.gba": {
                 "hash": "52b04e81635c1beb586af88eb5e2187e",
                 "size": 20800,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/mister-boot.gba",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/mister-boot.gba",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -79,7 +79,7 @@
             "|games/PSX/mister-boot.chd": {
                 "hash": "1edb003ad9748b2514808c3bbd493b3f",
                 "size": 61394,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/mister-boot.chd",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/mister-boot.chd",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -88,7 +88,7 @@
             "|games/PSX/mister-demo.chd": {
                 "hash": "3fe71b0873cf43534b942f57418795cc",
                 "size": 27881619,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/mister-demo.chd",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/mister-demo.chd",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -97,7 +97,7 @@
             "|games/N64/mister-boot.z64": {
                 "hash": "3f32ee03ff43cde1f66817969ab4da3f",
                 "size": 1052672,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/mister-boot.z64",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/mister-boot.z64",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -106,7 +106,7 @@
             "_Console (autoboot)/NEC PC Engine.mgl": {
                 "hash": "67ed9c24781f3af316feeb52ade0e8d0",
                 "size": 152,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/NEC.PC.Engine.mgl",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/NEC.PC.Engine.mgl",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -115,7 +115,7 @@
             "_Console (autoboot)/Nintendo Gameboy.mgl": {
                 "hash": "8626bddb62b2fb8e2fd43706102d2b8a",
                 "size": 146,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/Nintendo.Gameboy.mgl",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/Nintendo.Gameboy.mgl",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -124,7 +124,7 @@
             "_Console (autoboot)/Nintendo NES.mgl": {
                 "hash": "5b9f0712c3fec17603ad74392af2680a",
                 "size": 143,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/Nintendo.NES.mgl",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/Nintendo.NES.mgl",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -133,7 +133,7 @@
             "_Console (autoboot)/Nintendo SNES.mgl": {
                 "hash": "9ad182c7c47f4a9e16ac49c08639facd",
                 "size": 144,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/Nintendo.SNES.mgl",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/Nintendo.SNES.mgl",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -142,7 +142,7 @@
             "_Console (autoboot)/SEGA 32X.mgl": {
                 "hash": "1fe5931592c73aef82228ac702a3b10f",
                 "size": 144,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/SEGA.32X.mgl",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/SEGA.32X.mgl",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -151,7 +151,7 @@
             "_Console (autoboot)/SEGA Genesis.mgl": {
                 "hash": "6a1e9cc224a29cba55bf85dac433fc5e",
                 "size": 148,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/SEGA.Genesis.mgl",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/SEGA.Genesis.mgl",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -160,7 +160,7 @@
             "_Console (autoboot)/SEGA Master System.mgl": {
                 "hash": "559e3f227b3915000a2fe6dd0a8f7074",
                 "size": 143,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/SEGA.Master.System.mgl",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/SEGA.Master.System.mgl",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -169,7 +169,7 @@
             "_Console (autoboot)/Nintendo GBA.mgl": {
                 "hash": "1d568ed58ec9ac9c8503da6c15ba617b",
                 "size": 143,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/Nintendo.GBA.mgl",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/Nintendo.GBA.mgl",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -178,7 +178,7 @@
             "_Console (autoboot)/Sony PlayStation.mgl": {
                 "hash": "4d305925161b4f2da6406d034080b802",
                 "size": 143,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/Sony.PlayStation.mgl",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/Sony.PlayStation.mgl",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -187,7 +187,7 @@
             "_Console (autoboot)/Nintendo 64.mgl": {
                 "hash": "7b85463ea145d970bf9e184d20da1e47",
                 "size": 143,
-                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/Nintendo.64.mgl",
+                "url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/Nintendo.64.mgl",
                 "tags": [],
                 "overwrite": true,
                 "reboot": false
@@ -230,6 +230,6 @@
             }
         },
 
-        "base_files_url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.20.0/"
+        "base_files_url": "https://github.com/uberyoji/mister-boot-roms/releases/download/v.0.20/"
     }
     
